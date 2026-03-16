@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Heart & Hammer Construction Inc.</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <div class="logo-template">
+                    <span class="heart">♥</span> <span class="hammer">T</span>
+                    <div class="logo-text">
+                        <strong>HEART & HAMMER</strong>
+                        <span>CONSTRUCTION INC.</span>
+                    </div>
+                </div>
+            </a>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="page-header">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>We're ready to discuss your next construction project.</p>
+            </div>
+        </section>
+
+        <section class="contact-section container section">
+            <div class="grid-2">
+                <div class="contact-details">
+                    <h2>Get in Touch</h2>
+                    <p>Whether you have a question about our services, want to discuss a specific project, or need a quote, our team is here to help.</p>
+
+                    <div class="contact-info-block">
+                        <h3>Contact Info</h3>
+                        <p><strong>Email:</strong> <a href="mailto:heartandhammer101@gmail.com">heartandhammer101@gmail.com</a></p>
+                        <p><strong>Phone - Galit (Rachel):</strong> <a href="tel:+18182807910">818-280-7910</a></p>
+                        <p><strong>Phone - Josh:</strong> <a href="tel:+13104027472">310-402-7472</a></p>
+                    </div>
+
+                    <div class="contact-info-block">
+                        <h3>Mailing Address</h3>
+                        <p>Heart & Hammer Construction Inc.<br>
+                        6442 Platt Ave., Suite 355<br>
+                        West Hills, CA 91307</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-container card">
+                    <h2>Request a Quote</h2>
+                    <form name="contact" method="POST" data-netlify="true" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Full Name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Phone Number" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Email Address" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="location">Location</label>
+                            <input type="text" id="location" name="location" placeholder="City, Zip Code" required>
+                        </div>
+
+                        <div class="grid-2-form">
+                            <div class="form-group">
+                                <label for="budget">Budget</label>
+                                <input type="text" id="budget" name="budget" placeholder="Enter your budget" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="sqft">Project Size (SQFT)</label>
+                                <input type="text" id="sqft" name="sqft" placeholder="e.g., 1500">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="start-date">Preferred Start Date</label>
+                            <input type="date" id="start-date" name="start-date" placeholder="mm/dd/yyyy">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h4>Heart & Hammer Construction Inc.</h4>
+                <p>Remodeling • Additions • ADU • New Construction</p>
+                <p>Lic. #1148754</p>
+            </div>
+            <div class="footer-contact">
+                <p>Email: <a href="mailto:heartandhammer101@gmail.com">heartandhammer101@gmail.com</a></p>
+                <p>Galit: (818) 280-7910 | Josh: (310) 402-7472</p>
+            </div>
+            <div class="footer-address">
+                <p>6442 Platt Ave., Suite 355</p>
+                <p>West Hills, CA 91307</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Heart & Hammer Construction Inc. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
